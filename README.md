@@ -1,8 +1,8 @@
 # Incode Vision Internship Tasks
 
-This repository contains all the tasks completed during my **Data Science Internship** at **Incode Vision**.
+This repository contains the projects completed during my **Data Science Internship** at **Incode Vision**.
 
-The objective of this internship is to strengthen practical knowledge of data preprocessing, exploratory data analysis, machine learning, and customer analytics by implementing real-world data science projects using Python.
+The internship focuses on applying core data science concepts such as data preprocessing and exploratory data analysis using real-world datasets.
 
 ---
 
@@ -19,21 +19,17 @@ incode-vision-internship-tasks/
 │
 ├── task2/
 │
-├── task3/
-│
-└── task4/
+└── README.md
 ```
 
 ---
 
-## Tasks
+## Internship Tasks
 
 | Task | Project | Status |
 |------|---------|--------|
-| Task 1 | Data Cleaning & Preprocessing | ✅ Completed |
-| Task 2 | Exploratory Data Analysis (EDA) | ⏳ In Progress |
-| Task 3 | Sales Prediction Model | ⏳ Pending |
-| Task 4 | Customer Segmentation Analysis | ⏳ Pending |
+| Task 1 | Data Cleaning & Preprocessing Pipeline | ✅ Completed |
+| Task 2 | Exploratory Data Analysis (EDA) | ⏳ Coming Soon |
 
 ---
 
@@ -50,6 +46,4 @@ incode-vision-internship-tasks/
 
 ## About
 
-This repository documents my internship journey through hands-on data science projects. Each task focuses on applying fundamental concepts such as data preprocessing, visualization, machine learning, and clustering using real-world datasets.
-
----
+This repository showcases my work completed during the Incode Vision Internship. Each task demonstrates practical implementation of fundamental data science concepts using Python and real-world datasets.
