@@ -29,7 +29,7 @@ incode-vision-internship-tasks/
 | Task | Project | Status |
 |------|---------|--------|
 | Task 1 | Data Cleaning & Preprocessing Pipeline | ✅ Completed |
-| Task 2 | Exploratory Data Analysis (EDA) | ⏳ Coming Soon |
+| Task 2 | Exploratory Data Analysis (EDA) |  ✅ Completed  |
 
 ---
 
